@@ -289,12 +289,11 @@ adrs <- adrs %>%
       AVAL = aval_resp(AVALC),
       ANL01FL = "Y"
     )
-  )
-
-adrs <- adrs %>%
+  ) %>%
   derive_extreme_records(
+    dataset = .,
     dataset_ref = adsl,
-    dataset_add = adrs,
+    dataset_add = .,
     by_vars = get_admiral_option("subject_keys"),
     filter_add = PARAMCD == "CBOR" & AVALC %in% c("CR", "PR"),
     order = exprs(ADT, RSSEQ),
