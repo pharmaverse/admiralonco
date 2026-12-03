@@ -1,5 +1,12 @@
 # admiralonco (development version)
 
+## Documentation
+
+- The `CBCP` derivation was fixed in the `ADRS` and basic `ADRS` vignettes and
+  templates by passing `dataset = .` and `dataset_add = .` to
+  `derive_extreme_records()` so that the `CBOR` records derived earlier in the
+  pipe are used. (#366)
+
 # admiralonco 1.5.0
 
 ## Documentation
