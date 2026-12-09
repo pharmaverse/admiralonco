@@ -2,7 +2,7 @@
 
 **\[deprecated\]** The `derive_param_confirmed_bor()` function has been
 superseded in favor of
-[`derive_extreme_event()`](https:/pharmaverse.github.io/admiral/v1.5.0/cran-release/reference/derive_extreme_event.html).
+[`derive_extreme_event()`](https:/pharmaverse.github.io/admiral/cran-release/reference/derive_extreme_event.html).
 
 Adds a parameter for confirmed best overall response (BOR)
 
@@ -67,7 +67,7 @@ derive_param_confirmed_bor(
   account.
 
   *Permitted Values:* a `date_source` object (see
-  [`admiral::date_source()`](https:/pharmaverse.github.io/admiral/v1.5.0/cran-release/reference/date_source.html)
+  [`admiral::date_source()`](https:/pharmaverse.github.io/admiral/cran-release/reference/date_source.html)
   for details)
 
 - source_datasets:
@@ -405,6 +405,7 @@ derive_param_confirmed_bor(
 #>   https://pharmaverse.github.io/admiraldev/dev/articles/programming_strategy.html#deprecation
 #> Warning: Dataset contains CR records followed by PR.
 #> Run `get_crpr_dataset()` to access the CR records records followed by PR
+#> # An admiral dataset (class: BDS (inferred))
 #> # A tibble: 9 × 8
 #>   USUBJID AVALC         PARAMCD ANL01FL ADT        STUDYID TRTSDT     PARAM     
 #>   <chr>   <chr>         <chr>   <chr>   <date>     <chr>   <date>     <chr>     
@@ -440,6 +441,7 @@ derive_param_confirmed_bor(
   filter(PARAMCD == "CBOR")
 #> Warning: Dataset contains CR records followed by PR.
 #> Run `get_crpr_dataset()` to access the CR records records followed by PR
+#> # An admiral dataset (class: BDS (inferred))
 #> # A tibble: 9 × 8
 #>   USUBJID AVALC         PARAMCD ANL01FL ADT        STUDYID TRTSDT     PARAM     
 #>   <chr>   <chr>         <chr>   <chr>   <date>     <chr>   <date>     <chr>     

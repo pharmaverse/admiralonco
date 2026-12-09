@@ -65,6 +65,7 @@ signal_crpr(adrs, order = exprs(ADT))
 #> Run `get_crpr_dataset()` to access the CR records records followed by PR
 
 get_crpr_dataset()
+#> # An admiral dataset
 #> # A tibble: 2 × 5
 #>   USUBJID ADTC       AVALC ADT        STUDYID
 #>   <chr>   <chr>      <chr> <date>     <chr>  
