@@ -7,7 +7,7 @@ cancer studies based on [**Prostate Cancer Working Group 4 (PCWG4)**
 criteria](https://doi.org/10.1200/JCO-25-02834) (Armstrong et al., *J
 Clin Oncol* 2026;44:1249-1265). Most of the endpoints are derived by
 calling
-[`admiral::derive_extreme_event()`](https:/pharmaverse.github.io/admiral/v1.5.0/cran-release/reference/derive_extreme_event.html).
+[`admiral::derive_extreme_event()`](https:/pharmaverse.github.io/admiral/cran-release/reference/derive_extreme_event.html).
 
 PCWG4 retains the PCWG3 approach of combining RECIST 1.1 soft-tissue
 response with PCWG bone-lesion response into a single overall
@@ -185,7 +185,7 @@ confirm it, unlike the 2-to-5-lesion PDu path above.
 This vignette’s test data (`rs_onco_pcwg4`) carries pre-adjudicated bone
 response categories (`PD`, `PDu`, `NON-PD`, `NED`, `NE`) rather than raw
 new lesion counts, so the
-[`derive_param_computed()`](https:/pharmaverse.github.io/admiral/v1.5.0/cran-release/reference/derive_param_computed.html)
+[`derive_param_computed()`](https:/pharmaverse.github.io/admiral/cran-release/reference/derive_param_computed.html)
 step below does not need to change to account for this rule — it is
 applied upstream, the same way the 2+2 confirmation is applied upstream
 of the categories you read in. If your source `RS` data instead carries
@@ -701,7 +701,7 @@ This vignette reports PSMA-PET at the visit level only, consistent with
 PCWG4 treating it as an independent, separately-reported endpoint. If
 your study instead requires a best-overall-response roll-up for PSMA-PET
 specifically, the same
-[`derive_extreme_event()`](https:/pharmaverse.github.io/admiral/v1.5.0/cran-release/reference/derive_extreme_event.html)
+[`derive_extreme_event()`](https:/pharmaverse.github.io/admiral/cran-release/reference/derive_extreme_event.html)
 pattern used for `BOR` above can be applied, substituting the PSMA-PET
 response categories (there is no PR or SD for PSMA-PET). Confirm with
 your team whether this roll-up is needed before including it in a
@@ -769,7 +769,7 @@ adrs <- adrs %>%
 
 In this section, we derive PSA50 (\>=50% decline from baseline) and
 PSA90 (\>=90% decline) endpoints, both unconfirmed and confirmed, using
-[`derive_extreme_event()`](https:/pharmaverse.github.io/admiral/v1.5.0/cran-release/reference/derive_extreme_event.html)
+[`derive_extreme_event()`](https:/pharmaverse.github.io/admiral/cran-release/reference/derive_extreme_event.html)
 applied to PSA percent change from baseline (`PCHG`) derived from the LB
 domain (ADPSA). For all PSA endpoints, response (`AVALC = "Y"`) is
 prioritized over no response (`AVALC = "N"`), and subjects without any

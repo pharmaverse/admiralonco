@@ -2,7 +2,7 @@
 
 **\[deprecated\]** The `derive_param_clinbenefit()` function has been
 deprecated in favor of
-[`derive_extreme_event()`](https:/pharmaverse.github.io/admiral/v1.5.0/cran-release/reference/derive_extreme_event.html).
+[`derive_extreme_event()`](https:/pharmaverse.github.io/admiral/cran-release/reference/derive_extreme_event.html).
 
 Adds a parameter for clinical benefit/disease control
 
@@ -273,6 +273,7 @@ derive_param_clinbenefit(
 #> ✖ This message will turn into a warning at the beginning of 2027.
 #> ℹ See admiral's deprecation guidance:
 #>   https://pharmaverse.github.io/admiraldev/dev/articles/programming_strategy.html#deprecation
+#> # An admiral dataset (class: BDS (inferred))
 #> # A tibble: 4 × 7
 #>   USUBJID PARAMCD AVALC ADT        STUDYID ANL01FL TRTSDT    
 #>   <chr>   <chr>   <chr> <date>     <chr>   <chr>   <date>    

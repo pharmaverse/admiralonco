@@ -2,7 +2,7 @@
 
 **\[deprecated\]** The `derive_param_response()` function has been
 superseded in favor of
-[`derive_extreme_event()`](https:/pharmaverse.github.io/admiral/v1.5.0/cran-release/reference/derive_extreme_event.html).
+[`derive_extreme_event()`](https:/pharmaverse.github.io/admiral/cran-release/reference/derive_extreme_event.html).
 
 Adds a parameter indicating if a response has been observed. If a
 response has been observed, `AVALC` is set to "Y" and `ADT` is set to
@@ -78,12 +78,12 @@ derive_param_response(
   `list(adrs= adrs)`).
 
   The name must match the `dataset_name` field of the
-  [`admiral::date_source()`](https:/pharmaverse.github.io/admiral/v1.5.0/cran-release/reference/date_source.html)
+  [`admiral::date_source()`](https:/pharmaverse.github.io/admiral/cran-release/reference/date_source.html)
   object specified for `source_pd`.
 
   The variables specified by the `subject_keys` argument and the `date`
   field of the
-  [`admiral::date_source()`](https:/pharmaverse.github.io/admiral/v1.5.0/cran-release/reference/date_source.html)
+  [`admiral::date_source()`](https:/pharmaverse.github.io/admiral/cran-release/reference/date_source.html)
   object are expected in the dataset.
 
 - set_values_to:
@@ -237,6 +237,7 @@ derive_param_response(
 #> ✖ This message will turn into a warning at the beginning of 2027.
 #> ℹ See admiral's deprecation guidance:
 #>   https://pharmaverse.github.io/admiraldev/dev/articles/programming_strategy.html#deprecation
+#> # An admiral dataset (class: BDS (inferred))
 #> # A tibble: 17 × 8
 #>    USUBJID PARAMCD AVALC ANL01FL STUDYID ADT         AVAL PARAM                 
 #>    <chr>   <chr>   <chr> <chr>   <chr>   <date>     <dbl> <chr>                 
