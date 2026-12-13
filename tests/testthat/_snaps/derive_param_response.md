@@ -12,6 +12,7 @@
       x This message will turn into a warning at the beginning of 2027.
       i See admiral's deprecation guidance: https://pharmaverse.github.io/admiraldev/dev/articles/programming_strategy.html#deprecation
     Output
+      # An admiral dataset (class: BDS (inferred))
       # A tibble: 17 x 8
          USUBJID PARAMCD AVALC CHECKKEPTCOL STUDYID ADT         AVAL PARAM            
          <chr>   <chr>   <chr> <chr>        <chr>   <date>     <dbl> <chr>            
