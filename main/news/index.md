@@ -2,6 +2,15 @@
 
 ## admiralonco (development version)
 
+### Documentation
+
+- The `CBCP` derivation was fixed in the `ADRS` and basic `ADRS`
+  vignettes and templates by passing `dataset = .` and `dataset_add = .`
+  to
+  [`derive_extreme_records()`](https:/pharmaverse.github.io/admiral/cran-release/reference/derive_extreme_records.html)
+  so that the `CBOR` records derived earlier in the pipe are used.
+  ([\#366](https://github.com/pharmaverse/admiralonco/issues/366))
+
 ## admiralonco 1.5.0
 
 CRAN release: 2026-08-21

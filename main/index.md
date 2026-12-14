@@ -111,6 +111,6 @@ and companies for their work on the package:
 Teckla Akinyi, Uwe Bader, Stephen Gormley, Liming Jin, Samia Kabi, Zhang
 Kangjie, Karl Kennedy, Konstantina Koukourikou, Pavan Kumar, Edoardo
 Mancini, Matt Marino, Thomas Neitmann, Vinh Nguyen, Hinal Patel, Andrew
-Smith, Olga Starostecka, Gopi Vegesna, Ashwini Weber, Annie Yang,
-[![Amgen
+Smith, Olga Starostecka, Chen-Yang Su, Gopi Vegesna, Ashwini Weber,
+Annie Yang, [![Amgen
 Inc.](reference/figures/amgen_logo.png)](https://www.amgen.com/)
